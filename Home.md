@@ -7,4 +7,3 @@ TODO:
 - When to apply actions so that compatibility checking is correct
     * Apply actions each time we check compatibility
     * Or change the graph as we get more actions
-- Removing actions from the ArrayList (actions).
