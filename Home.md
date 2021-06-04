@@ -4,6 +4,7 @@ I am currently working on this project and I will most likely make daily pushes 
 
 TODO:
 
+DONE:
+- Removing Actions
 - When to apply actions so that compatibility checking is correct
-    * Apply actions each time we check compatibility
-    * Or change the graph as we get more actions
+    * Change the graph as we get more actions**
