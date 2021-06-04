@@ -4,7 +4,7 @@ I am currently working on this project and I will most likely make daily pushes 
 
 TODO:
 
-- When to apply actions and such
+- When to apply actions so that compatibility checking is correct
     * Apply actions each time we check compatibility
     * Or change the graph as we get more actions
 - Removing actions from the ArrayList (actions).
