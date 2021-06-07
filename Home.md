@@ -3,7 +3,8 @@ Welcome to the sudoku-solver wiki!
 I am currently working on this project and I will most likely make daily pushes to the main branch with new changes.
 
 TODO:
-- It seems a infinite loop is going on when the algorithm needs to backtrack
+- When backtracking the previously made actions need to be deleted to make room for adjustments
+- The value of i needs to be preserved so that backtracking can take place at the right place
 
 DONE:
 - Removing Actions
