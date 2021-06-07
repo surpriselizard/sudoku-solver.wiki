@@ -3,6 +3,7 @@ Welcome to the sudoku-solver wiki!
 I am currently working on this project and I will most likely make daily pushes to the main branch with new changes.
 
 TODO:
+- Something wrong with the backtracking
 
 DONE:
 - When backtracking the previously made actions need to be deleted to make room for adjustment
