@@ -1,13 +1,5 @@
 Welcome to the sudoku-solver wiki!
 
-I am currently working on this project and I will most likely make daily pushes to the main branch with new changes.
+The GUI version of this program is not finished but the Console version can be found on Version 1.0. 
 
-TODO:
-
-DONE:
-- need to find a better place for x and y in 'solveInput()' to be incremented.
-- When backtracking the previously made actions need to be deleted to make room for adjustment
-- The value of i needs to be preserved so that backtracking can take place at the right place
-- When to apply actions so that compatibility checking is correct
-    * Change the graph as we get more actions**
-- Fixed a problem with the graph being passed-by-value with 'refreshActions' rather than just changing the inner values.
+I am not working on this at the moment and there are a number of problems with the program in it's current state. To test it out, please try Version 1.0.
